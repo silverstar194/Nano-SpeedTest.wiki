@@ -1,6 +1,8 @@
 ## Welcome to the Nano-SpeedTest wiki!
 This wiki will provide design decisions, implementation details and general notes as Nano SpeedTest is developed.
 
+Requirements and Specifications Live Doc: https://docs.google.com/document/d/1O4ZmBJi4g5P6NYVU33qeHF_0Pf0JlAniyPExZ_2JKG0/edit?usp=sharing
+
 ### Our useful links:
 1. Discord: https://discord.gg/TkgQ6aR
 2. Google Calendar for Deadlines and Meetings:
