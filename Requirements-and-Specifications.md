@@ -1,5 +1,5 @@
 # Live document for editing until draft 1.0 is workable:
-# https://docs.google.com/document/d/1O4ZmBJi4g5P6NYVU33qeHF_0Pf0JlAniyPExZ_2JKG0/edit?usp=sharing
+https://docs.google.com/document/d/1O4ZmBJi4g5P6NYVU33qeHF_0Pf0JlAniyPExZ_2JKG0/edit?usp=sharing
 
 # Requirements and Specification Document
 2018-09-19, version 1.0
