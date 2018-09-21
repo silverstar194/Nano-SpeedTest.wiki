@@ -27,7 +27,7 @@ The Django Backend Developer will be responsible for handling design and develop
 
 Responsibilities:
 
-While the Django Backend Developer is responsible for the websites backend, the Nano Transactions and PoW Developer is responsible for making the Nano Transactions happen. They must design and implement how transitions are made and sent, how PoW and dPoW is handled, how PoW cacheing happens, how multiple transactions are scheduled, etc. While there are existing Python libraries to integrate with for much of the heavy lifting customization is sure to be needed.
+While the Django Backend Developer is responsible for the websites backend, the Nano Transactions and PoW Developer is responsible for making the Nano Transactions happen. They must design and implement how transitions are made and sent, how PoW and dPoW is handled, how PoW caching happens, how multiple transactions are scheduled, etc. While there are existing Python libraries to integrate with for much of the heavy lifting customization is sure to be needed.
 
 ### Nano Node Architecture, Maintenance and Timing
 * Strong knowledge of C++
@@ -84,5 +84,5 @@ Coordinate development across roles, provide leadership and clarity in deadlines
  
 Responsibilities:
 
-You're role is to help everyone succeed by helping where need. by providing support, insight and problem solving to team members as issues arise. Additional, provide support to teammates to meet goals and deadlines and fill gaps where scope is greater then anticipated.
+You're role is to help everyone succeed by helping where need. by providing support, insight and problem solving to team members as issues arise. Additional, provide support to teammates to meet goals and deadlines and fill gaps where scope is greater than anticipated.
 
