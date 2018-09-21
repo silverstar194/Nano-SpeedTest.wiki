@@ -9,4 +9,5 @@ Discord: @Troy#4138 (Core Nano Team HR lead)
 
 ### Nano Node Questions
 Discord: @renesq#4080 (Creator nanoo.tools)
+
 Discord: @rawrmaan#4832 (Creator nanode.co)
