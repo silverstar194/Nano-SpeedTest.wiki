@@ -7,5 +7,5 @@ Discord: @jayycox#5013 (Also Owner of nanex.co Nano Trading Platform)
 ### Nano Core Team
 Discord: @Troy#4138 (Core Nano Team HR lead)
 
-## Nano Node Questions
+### Nano Node Questions
 Discord: @renesq#4080 (Creator nanoo.tools)
