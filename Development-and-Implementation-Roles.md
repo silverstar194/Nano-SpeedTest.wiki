@@ -73,14 +73,16 @@ The UI and UX engineer is responsible for making sure the user has an excellent 
 
 Responsibilities:
 
-TODO
+Coordinate development across roles, provide leadership and clarity in deadlines and goals. Understand system as a whole and guide cross roles designs and decisions. Update documentations, track design decisions, ensure maintenance of quality. Provide all roles with tools and resources for success.
 
-### Generalist
+### Generalist and Quality Control
 * Willingness to tackle in depth problem areas that arise
 * Keen eye for quality control
 * Ability to joggle several issues simultaneously
 * Extreme attention to security concerns
+* High availability 
  
 Responsibilities:
 
-TODO
+You're role is to help everyone succeed by helping where need. by providing support, insight and problem solving to team members as issues arise. Additional, provide support to teammates to meet goals and deadlines and fill gaps where scope is greater then anticipated.
+
