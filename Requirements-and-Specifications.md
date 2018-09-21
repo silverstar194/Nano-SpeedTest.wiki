@@ -36,3 +36,5 @@ List here all of the external entities, other than users, on which your system w
 ## Specification
 A detailed specification of the system. Every possible execution should be in the specification, though not every aspect need be covered in extraordinary depth. UML, or other diagrams, such as finite automata, or other appropriate specification formalisms, are encouraged over natural language.
 
+### Diagram of System Parts and Relations
+![](https://github.com/silverstar194/Nano-SpeedTest/blob/master/Diagrams/Meta%20Diagram.png)`
