@@ -39,6 +39,7 @@ While the Django Backend Developer is responsible for the websites backend, the 
 Responsibilities:
 
 1). Setup needed Nano Nodes with help of AWS Architecture developer
+
 2). Given a transaction from the Nano Transactions and PoW Developer record the time is hits the Nano network and record end time when Nano nodes accept the transaction as confirmed.
 
 This role is likely to be on the more difficult side. Currently there is no good way to time transactions. Talking with Nano community members the best way to time transactions is likely to involve custom C++ code within the Nano node or monitoring packet traffic for transactions over several nodes. Strong C++ and network skills will be gained in this role.
