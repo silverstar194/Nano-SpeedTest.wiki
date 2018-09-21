@@ -1,4 +1,4 @@
-Outlined below are the eight roles I believe would serve to evenly spread responsible and workload. Everyone is bring a different mix of experience and skills so I am sure everyone will find something of interest. No one is going to know everything within the role so pick something that you want to learn about as well.
+Outlined below are the eight roles I believe would serve to evenly spread responsible and workload. Everyone is bring a different mix of experience and skills so I am sure everyone will find something of interest. No one is going to know everything within the role so pick something that you want to learn about.
 
 ### AWS Architecture and Management Engineer 
 * Willingness to read and digest vast documentation
