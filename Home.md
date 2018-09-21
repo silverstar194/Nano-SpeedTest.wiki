@@ -33,3 +33,5 @@ Most of this we won't need to know fully. Focus on Node Setup, Key Management an
 4. Ember (Frontend): https://www.emberjs.com/
 4. Amazon Aurora (MySQL Database): https://aws.amazon.com/rds/aurora/
 
+## Design Tools
+1. UML and Flowchart Creation: https://www.draw.io/
