@@ -6,7 +6,7 @@ Outlined below are the eight roles I believe would serve to evenly spread respon
 * Understand scalability and reliability vs cost
 * Strong cloud computing skills
 
-Responsibilities:
+**Responsibilities:**
 
 The AWS Architecture and Management will setup the needed servers, autoscaling, databases, Nano nodes and other AWS services we will need to develop and deploy. They will also be responsible for CloudFlare integration and mitigating potential DDOS attacks. Once setup responsibility will fall to documentation, clarity in proper use cases for each AWS service and explanation to other team members.
 
@@ -15,7 +15,7 @@ The AWS Architecture and Management will setup the needed servers, autoscaling, 
 * Experience with model, controller, view philosophy
 * Strong grasp of OOP and object relations 
 
-Responsibilities:
+**Responsibilities:**
 
 The Django Backend Developer will be responsible for handling design and development of backend. This included proper models for data storage, proper integration with frontend and calling code written for Nano transactions. They will also work closely with the AWS Architecture to deploy the final backend server to AWS.
 
@@ -25,7 +25,7 @@ The Django Backend Developer will be responsible for handling design and develop
 * Experience with REST APIs
 * Experience with cryptocurrencies 
 
-Responsibilities:
+**Responsibilities:**
 
 While the Django Backend Developer is responsible for the websites backend, the Nano Transactions and PoW Developer is responsible for making the Nano Transactions happen. They must design and implement how transitions are made and sent, how PoW and dPoW is handled, how PoW caching happens, how multiple transactions are scheduled, etc. While there are existing Python libraries to integrate with for much of the heavy lifting customization is sure to be needed.
 
@@ -36,7 +36,7 @@ While the Django Backend Developer is responsible for the websites backend, the 
 * Experience with Wireshark and network packets
 * Willingness to learn Nano protocol in depth
 
-Responsibilities:
+**Responsibilities:**
 
 1). Setup needed Nano Nodes with help of AWS Architecture developer
 
@@ -50,7 +50,7 @@ This role is likely to be on the more difficult side. Currently there is no good
 * Strong communication skills
 * Work closely with UI Design and UX Management role
 
-Responsibilities:
+**Responsibilities:**
 
 The frontend developer will be responsible for making the UI designer's dreams come true by leveraging a frontend framework like Ember or Angular. They will also would closely with the backend developer to ensure data is transferred properly from the backend.
 
@@ -61,7 +61,7 @@ The frontend developer will be responsible for making the UI designer's dreams c
 * Willingness to work with other Nano project leaders
 * Business experience
 
-Responsibilities:
+**Responsibilities:**
 
 The UI and UX engineer is responsible for making sure the user has an excellent experience on the website. You are likely to work closely with experts in the Nano community, run surveys on Reddit, develop UI mockups and flowcharts and interface directly with the Nano Core team. Ultimately the websites feel and look is in your hands.  
 
@@ -71,7 +71,7 @@ The UI and UX engineer is responsible for making sure the user has an excellent 
 * Strong communication skills and time management 
 * High availability 
 
-Responsibilities:
+**Responsibilities:**
 
 Coordinate development across roles, provide leadership and clarity in deadlines and goals. Understand system as a whole and guide cross roles designs and decisions. Update documentations, track design decisions, ensure maintenance of quality. Provide all roles with tools and resources for success.
 
@@ -82,7 +82,7 @@ Coordinate development across roles, provide leadership and clarity in deadlines
 * Extreme attention to security concerns
 * High availability 
  
-Responsibilities:
+**Responsibilities:**
 
 You're role is to help everyone succeed by helping where need. by providing support, insight and problem solving to team members as issues arise. Additional, provide support to teammates to meet goals and deadlines and fill gaps where scope is greater than anticipated.
 
