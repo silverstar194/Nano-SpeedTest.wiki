@@ -1,6 +1,6 @@
 Outlined below are the eight roles I believe would serve to evenly spread responsible and workload. Everyone is bring a different mix of experience and skills so I am sure everyone will find something of interest. No one is going to know everything within the role so pick something that you want to learn about as well.
 
-### AWS Architecture and Management
+### AWS Architecture and Management Engineer 
 * Willingness to read and digest vast documentation
 * Strong grasp of Linux
 * Understand scalability and reliability vs cost
@@ -10,7 +10,7 @@ Responsibilities:
 
 The AWS Architecture and Management will setup the needed servers, autoscaling, databases, Nano nodes and other AWS services we will need to develop and deploy. They will also be responsible for CloudFlare integration and mitigating potential DDOS attacks. Once setup responsibility will fall to documentation, clarity in proper use cases for each AWS service and explanation to other team members.
 
-### Django Backend Development
+### Django Backend Development Engineer
 * Strong Python skills
 * Experience with model, controller, view philosophy
 * Strong grasp of OOP and object relations 
@@ -19,8 +19,8 @@ Responsibilities:
 
 The Django Backend Developer will be responsible for handling design and development of backend. This included proper models for data storage, proper integration with frontend and calling code written for Nano transactions. They will also work closely with the AWS Architecture to deploy the final backend server to AWS.
 
-### Nano Transactions and PoW Management
-* Understanding of distributed systems
+### Nano Transactions and PoW Management Engineer
+* Understanding of distributed systems 
 * Strong python skills
 * Experience with REST APIs
 * Experience with cryptocurrencies 
@@ -29,7 +29,7 @@ Responsibilities:
 
 While the Django Backend Developer is responsible for the websites backend, the Nano Transactions and PoW Developer is responsible for making the Nano Transactions happen. They must design and implement how transitions are made and sent, how PoW and dPoW is handled, how PoW caching happens, how multiple transactions are scheduled, etc. While there are existing Python libraries to integrate with for much of the heavy lifting customization is sure to be needed.
 
-### Nano Node Architecture, Maintenance and Timing
+### Nano Node Architecture, Maintenance and Timing Engineer
 * Strong knowledge of C++
 * Strong Linux and command line skills
 * Strong knowledge of UDP and TCP protocols
@@ -44,7 +44,7 @@ Responsibilities:
 
 This role is likely to be on the more difficult side. Currently there is no good way to time transactions. Talking with Nano community members the best way to time transactions is likely to involve custom C++ code within the Nano node or monitoring packet traffic for transactions over several nodes. Strong C++ and network skills will be gained in this role.
 
-### Frontend Implementation
+### Frontend Implementation Engineer
 * Strong Javascript skills
 * Prior experience with Ember, Angular or similar
 * Strong communication skills
@@ -55,7 +55,7 @@ Responsibilities:
 The frontend developer will be responsible for making the UI designer's dreams come true by leveraging a frontend framework like Ember or Angular. They will also would closely with the backend developer to ensure data is transferred properly from the backend.
 
 
-### UI Design and UX Management
+### UI Design and UX Management Engineer
 * Prior Experience with UI design 
 * Work closely with Frontend Implementation role
 * Willingness to work with other Nano project leaders
@@ -75,7 +75,7 @@ Responsibilities:
 
 Coordinate development across roles, provide leadership and clarity in deadlines and goals. Understand system as a whole and guide cross roles designs and decisions. Update documentations, track design decisions, ensure maintenance of quality. Provide all roles with tools and resources for success.
 
-### Generalist and Quality Control
+### Generalist and Quality Control Specialist 
 * Willingness to tackle in depth problem areas that arise
 * Keen eye for quality control
 * Ability to joggle several issues simultaneously
