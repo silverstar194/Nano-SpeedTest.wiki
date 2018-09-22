@@ -27,7 +27,7 @@ The Django Backend Developer will be responsible for handling design and develop
 
 **Responsibilities:**
 
-While the Django Backend Developer is responsible for the websites backend, the Nano Transactions and PoW Developer is responsible for making the Nano Transactions happen. They must design and implement how transitions are made and sent, how PoW and dPoW is handled, how PoW caching happens, how multiple transactions are scheduled, etc. While there are existing Python libraries to integrate with for much of the heavy lifting customization is sure to be needed.
+While the Django Backend Developer is responsible for the website's backend, the Nano Transactions and PoW Developer is responsible for making the Nano Transactions happen. They must design and implement how transitions are made and sent, how PoW and dPoW is handled, how PoW caching happens, how multiple transactions are scheduled, etc. While there are existing Python libraries to integrate with for much of the heavy lifting customization is sure to be needed.
 
 ### Nano Node Architecture, Maintenance and Timing Engineer
 * Strong knowledge of C++
@@ -63,7 +63,7 @@ The frontend developer will be responsible for making the UI designer's dreams c
 
 **Responsibilities:**
 
-The UI and UX engineer is responsible for making sure the user has an excellent experience on the website. You are likely to work closely with experts in the Nano community, run surveys on Reddit, develop UI mockups and flowcharts and interface directly with the Nano Core team. Ultimately the websites feel and look is in your hands.  
+The UI and UX engineer is responsible for making sure the user has an excellent experience on the website. You are likely to work closely with experts in the Nano community, run surveys on Reddit, develop UI mockups and flowcharts and interface directly with the Nano Core team. Ultimately the website's feel and look is in your hands.  
 
 ### Project Manager
 * Oversight of all project areas
