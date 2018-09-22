@@ -84,5 +84,5 @@ Coordinate development across roles, provide leadership and clarity in deadlines
  
 **Responsibilities:**
 
-You're role is to help everyone succeed by helping where need. by providing support, insight and problem solving to team members as issues arise. Additional, provide support to teammates to meet goals and deadlines and fill gaps where scope is greater than anticipated.
+Your role is to help everyone succeed by helping where need. by providing support, insight and problem solving to team members as issues arise. Additional, provide support to teammates to meet goals and deadlines and fill gaps where scope is greater than anticipated.
 
