@@ -1,5 +1,5 @@
 ### Team Members
-Sean Maloney 608-446-2016 maloney4@wisc.edu
+Group Email (use this to automatically send email to all 8 group members): nanospeedgroup@office365.wisc.edu
 
 ### dPoW Service
 Discord: @jayycox#5013 (Owner of nanex.co)
