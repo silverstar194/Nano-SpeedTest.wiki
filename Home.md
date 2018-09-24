@@ -36,3 +36,4 @@ Most of this we won't need to know fully. Focus on Node Setup, Key Management an
 
 ### Design Tools
 1. UML and Flowchart Creation: https://www.draw.io/
+2. UI Mockup Design: https://pingendo.com
