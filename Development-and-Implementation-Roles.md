@@ -55,7 +55,7 @@ This role is likely to be on the more difficult side. Currently there is no good
 The frontend developer will be responsible for making the UI designer's dreams come true by leveraging a frontend framework like Ember or Angular. They will also would closely with the backend developer to ensure data is transferred properly from the backend.
 
 
-### UI Design and UX Management Engineer (Other Sean)
+### UI Design and UX Management Engineer (Sean F.)
 * Prior Experience with UI design 
 * Work closely with Frontend Implementation role
 * Willingness to work with other Nano project leaders
@@ -65,7 +65,7 @@ The frontend developer will be responsible for making the UI designer's dreams c
 
 The UI and UX engineer is responsible for making sure the user has an excellent experience on the website. You are likely to work closely with experts in the Nano community, run surveys on Reddit, develop UI mockups and flowcharts and interface directly with the Nano Core team. Ultimately the website's feel and look is in your hands.  
 
-### Project Manager (Sean)
+### Project Manager (Sean M.)
 * Oversight of all project areas
 * Strong understanding of overall design
 * Strong communication skills and time management 
