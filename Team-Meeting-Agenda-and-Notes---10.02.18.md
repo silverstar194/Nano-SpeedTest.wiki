@@ -50,3 +50,9 @@ Matty Caulfield
 * Collab with Mitch and see how the PoW is going to plug into the APIs
 * (Stretch goal) Create one API that can pull mock data from the PoW services 
   and return it to the frontend 
+
+Ben Scudder
+* Working on extensive react tutorial from Udemy
+* Refresher on bootstrap
+* Explore APIs to link UI with backend
+* Getting more familiar with Nano
