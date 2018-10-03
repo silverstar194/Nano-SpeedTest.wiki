@@ -9,4 +9,6 @@
 * Break off for interrole issues and discussion
 
 
-### Notes:
+### Notes: 
+
+Jacob: I would like to have  functioning AWS architecture for having a nano node running that can communicate with a Django backend
