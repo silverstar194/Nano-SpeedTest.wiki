@@ -15,6 +15,10 @@
 
 Jacob: I would like to have  functioning AWS architecture for having a nano node running that can communicate with a Django backend
 
+Sean Felderman:
+- Read up on tutorials: Mainly on React, Bootstrap, and some Django (to better understand the options provided by templating)
+- Setup a basic page on the web/Try to get some integration with calling APIs but need to talk more with those in charge
+- Begin looking at UI/UX flow chart since it is needed for the next phase of the project
 
 Sean Maloney
 
