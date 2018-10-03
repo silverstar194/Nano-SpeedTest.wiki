@@ -28,3 +28,7 @@ Sean Maloney
 
 * Investigate timing and address issues that arose from team
  
+Sophia
+* Do basic C++ tutorial
+* Get a fundamental understanding of networks
+* Have a decent understanding of Nano protocol  
