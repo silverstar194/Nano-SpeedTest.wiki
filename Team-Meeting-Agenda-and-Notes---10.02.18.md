@@ -11,6 +11,8 @@
 
 ### Notes: 
 
+### Team Weekly Goals
+
 Jacob: I would like to have  functioning AWS architecture for having a nano node running that can communicate with a Django backend
 
 
