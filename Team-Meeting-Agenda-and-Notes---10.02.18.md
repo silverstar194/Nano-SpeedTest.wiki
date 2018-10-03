@@ -12,3 +12,10 @@
 ### Notes: 
 
 Jacob: I would like to have  functioning AWS architecture for having a nano node running that can communicate with a Django backend
+
+
+Sean Maloney
+-Talk to Troy and finalize community feedback
+-Find contacts for timing within Nano Community and make introductions
+-Investigate timing and address issues that arose from team
+ 
