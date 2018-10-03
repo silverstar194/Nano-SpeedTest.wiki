@@ -32,3 +32,14 @@ Sophia
 * Do basic C++ tutorial
 * Get a fundamental understanding of networks
 * Have a decent understanding of Nano protocol  
+
+
+Mitchell Mosure
+
+* Add the Django backend to Github and help setup AWS CodeBuild/CodeDeploy
+
+* Add a Nano transaction endpoint for testing
+
+* Add a dPoW endpoint for testing
+
+* Add documentation for these two endpoints
