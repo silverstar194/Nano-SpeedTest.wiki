@@ -43,3 +43,10 @@ Mitchell Mosure
 * Add a dPoW endpoint for testing
 
 * Add documentation for these two endpoints
+
+Matty Caulfield
+* Do some Django tutorials 
+* Collab with the UI team and hash out some API endpoints
+* Collab with Mitch and see how the PoW is going to plug into the APIs
+* (Stretch goal) Create one API that can pull mock data from the PoW services 
+  and return it to the frontend 
