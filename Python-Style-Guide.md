@@ -5,4 +5,4 @@ https://www.python.org/dev/peps/pep-0008/
 
 
 ### Python 2 or Python 3
-TBD
+Please use Python3
