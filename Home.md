@@ -13,7 +13,7 @@ https://calendar.google.com/calendar?cid=amk2dWZwbTgzaDlwMjFrcTl1b3R1bGN2MzBAZ3J
 1. All the details of Nano: https://developers.nano.org/
 2. Intro. On Using Nano Programmatically: https://www.nanode.co/docs
 3. Python Wrapper for the RCP calls (makes life much easier): https://pypi.org/project/nano-python/
-
+4. All in one install tool for Nano node: https://github.com/lephleg/nano-node-docker
 
 Most of this we won't need to know fully. Focus on Node Setup, Key Management and Block generation. 
 
