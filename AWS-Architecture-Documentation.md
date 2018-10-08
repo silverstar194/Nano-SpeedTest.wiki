@@ -31,4 +31,6 @@ sh ./setup.sh -sf
 curl -d '{ "action" : "wallet_create" }' 127.0.0.1:7076
 
 curl -d '{ "action": "account_create", "wallet": "XXXXXX" }' 127.0.0.1:7076. //XXXXX place the outup of wallet-create
+
+Edit the nano-node-monitor/config.php and uncomment nanoNodeAccount, nanoNodeRPC, nanoNodeRPCPort, 
   
