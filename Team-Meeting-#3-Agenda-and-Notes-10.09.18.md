@@ -6,6 +6,8 @@
 
 * Limitations you have encountered
 
+* Who do you need to work with Thursday?
+
 * How are those docs? What are you going to do?
 
 Design and Planning Document
