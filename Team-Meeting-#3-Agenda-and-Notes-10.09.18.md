@@ -3,6 +3,8 @@
    * What have you learned and its impact?
    * What are you doing next?
 
+* Limitations you have encountered
+
 * How are those docs? What are you going to do?
 
 Design and Planning Document
