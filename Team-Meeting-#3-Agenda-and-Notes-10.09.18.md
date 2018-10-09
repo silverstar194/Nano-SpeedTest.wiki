@@ -1,3 +1,4 @@
+## Meetings Outline
 * Stand up
    * What have you been doing?
    * What have you learned and its impact?
