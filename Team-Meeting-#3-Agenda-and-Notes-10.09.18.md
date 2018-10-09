@@ -20,5 +20,6 @@ https://docs.google.com/document/d/15GRSiPibBYkPTNdjm_r_80l5MZXtPCF9u4pLElLiURg/
 * Break off for interrole issues and discussion
 
 ## Notes:
+Next week goals:
 https://docs.google.com/document/d/1v-bDajTE7jld5Q-a1jt_vdGM33kmHLb85CeLuwPRj3s/edit?usp=sharing
 
