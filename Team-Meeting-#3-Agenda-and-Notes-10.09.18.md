@@ -1,6 +1,6 @@
 ## Meetings Outline
 * Stand up
-   * What have you been doing?
+   * What have you been doing? Did you meet your goals? Why or why not?
    * What have you learned and its impact?
    * What are you doing next?
 
