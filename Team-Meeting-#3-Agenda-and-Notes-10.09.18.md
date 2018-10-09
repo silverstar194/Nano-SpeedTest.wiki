@@ -1,0 +1,16 @@
+* Stand up
+   * What have you been doing?
+   * What have you learned and its impact?
+   * What are you doing next?
+
+* How are those docs? What are you going to do?
+
+Design and Planning Document
+https://docs.google.com/document/d/15GRSiPibBYkPTNdjm_r_80l5MZXtPCF9u4pLElLiURg/edit?usp=sharing
+
+* General team issues and discussion
+
+* Goals and deadlines
+
+* Break off for interrole issues and discussion
+
