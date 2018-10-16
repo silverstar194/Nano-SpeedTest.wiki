@@ -34,16 +34,16 @@ curl -d '{ "action": "account_create", "wallet": "XXXXXX" }' 127.0.0.1:7076. //X
 
 Edit the nano-node-monitor/config.php and uncomment nanoNodeAccount, nanoNodeRPC, nanoNodeRPCPort, 
 
-Link to install virtualenv
+
 ___________________________________________Moving on to other implementation _____________________________
 
 Edited the setup script: To be posted, Then od these instructions
 
-sudo chmod +x 400 && ./setup
-curl -d '{"action" :"stop" }' http://localhost:7076
-vim /etc/fstab ( insert line  "tmpfs /media/ramdisk tmpfs nodev,nosuid,size=3000M 0 0"  )
-mkdir /media/ramdisk && mount -a
-curl -d '{"action" :"stop" }' http://localhost:7076
-cp -a ~/RaiBlocks /media/ramdisk
-cd ~/rai-14.2.0-Linux/bin
-./rai_node --daemon --data_path=/media/ramdisk
+sudo chmod +x 400 && ./setup  
+curl -d '{"action" :"stop" }' http://localhost:7076  
+vim /etc/fstab ( insert line  "tmpfs /media/ramdisk tmpfs nodev,nosuid,size=3000M 0 0"  )  
+mkdir /media/ramdisk && mount -a  
+curl -d '{"action" :"stop" }' http://localhost:7076  
+cp -a ~/RaiBlocks /media/ramdisk  
+cd ~/rai-14.2.0-Linux/bin  
+./rai_node --daemon --data_path=/media/ramdisk  
