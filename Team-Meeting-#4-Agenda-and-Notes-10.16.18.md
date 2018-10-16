@@ -9,9 +9,9 @@ General Team issues and discussion
 
 Github Merges
 
-Other Team Review
-
 Our Design Document
+
+Other Team Review
 
 Goals and deadlines
 
