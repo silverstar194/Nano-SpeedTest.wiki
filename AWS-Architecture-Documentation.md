@@ -37,7 +37,7 @@ Edit the nano-node-monitor/config.php and uncomment nanoNodeAccount, nanoNodeRPC
 
 ___________________________________________Moving on to other implementation _____________________________
 
-Edited the setup script: To be posted, Then od these instructions
+Edited the setup script: To be posted, Then use these instructions
 
 sudo chmod +x 400 && ./setup  
 curl -d '{"action" :"stop" }' http://localhost:7076  
