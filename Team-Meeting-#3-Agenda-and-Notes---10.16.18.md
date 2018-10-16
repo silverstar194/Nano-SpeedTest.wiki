@@ -6,6 +6,13 @@
    * What are you doing next?
    * General Team issues and discussion
 
-* Goals and deadlines
+Github Merges
 
-* Break off for interrole issues and discussion
+Other Team Review
+
+Our Design Document
+
+Goals and deadlines
+
+Break off for interrole issues and discussion
+
