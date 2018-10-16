@@ -4,7 +4,7 @@
    * What have you been doing?
    * What have you learned and its impact?
    * What are you doing next?
-   * General Team issues and discussion
+General Team issues and discussion
 
 Github Merges
 
