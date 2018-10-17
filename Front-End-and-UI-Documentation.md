@@ -8,3 +8,6 @@ https://www.youtube.com/watch?v=08Oulp3OpJA
 https://medium.com/@omgwtfmarc/deploying-create-react-app-to-s3-or-cloudfront-48dae4ce0af
 
 https://www.fullstackreact.com/articles/deploying-a-react-app-to-s3/
+
+### React Style Guide
+https://github.com/airbnb/javascript/tree/master/react
