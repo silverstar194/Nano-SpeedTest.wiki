@@ -6,6 +6,9 @@ Requirements and Specifications Live Doc: https://docs.google.com/document/d/1O4
 Design and Planning Document Live Doc:
 https://docs.google.com/document/d/15GRSiPibBYkPTNdjm_r_80l5MZXtPCF9u4pLElLiURg/edit?usp=sharing
 
+Other Team's Design Review
+https://docs.google.com/document/d/1OkEWnYO7MKSWGMEPzzHG6_O9UPbHyQaf6CQbv9B300c/edit?usp=sharing
+
 ### Our useful links:
 1. Discord: https://discord.gg/TkgQ6aR
 2. Google Calendar for Deadlines and Meetings:
