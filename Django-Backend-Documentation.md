@@ -1,12 +1,15 @@
 Documentation on Django Backend
 # API Calls
-### getSingleTransaction
+
+### /getSingleTransaction
 `getSingleTransaction(arg1, arg2, ...)`
 Add a description...
 
-### getPastStatistics
+### /getPastStatistics
 `getPastStatistics(arg1, arg2, ...)`
 Add a description...
 
-`getPastStatistics(arg1, arg2, ...)`
+### /subsribeToEmail
+`subscribeToEmail(Email)`
 Add a description...
+* `Email` (String) required
