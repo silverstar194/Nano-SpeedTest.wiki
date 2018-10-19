@@ -14,7 +14,7 @@ Sends a single transaction from one random location to another.
 * ReceiverId
 * Amount
 
-### GET /Transaction/Get/?TransactionId={XXXXXXXXX}
+### GET /Transaction/Get/?TransactionId={transactionId}
 
 Returns the full detail of a transaction based on the transaction ID.
 
@@ -30,7 +30,7 @@ Returns the full detail of a transaction based on the transaction ID.
 * EndTime
 * InitiatorIp
 
-### /getPastStatistics
+### POST /Transaction/History/?
 `getPastStatistics(location1, location2)`
 
 Returns all information about transaction tests that have been done between two specified locations.
