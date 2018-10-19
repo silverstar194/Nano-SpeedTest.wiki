@@ -1,28 +1,42 @@
 Documentation on Django Backend
 # API Calls
 
-### /getSingleTransaction
-`getSingleTransaction(arg1, arg2, ...)`
+### /getRandomTransaction
+`getSingleTransaction()`
 
-Add a description...
+Sends a single transaction from one random location to another.  Returns a transaction hash (ID).
+**Attributes**
+* None
+
+
+### /getSingleTransaction
+`getSingleTransaction(location1, location2)`
+
+Sends a single transaction from one specified location to another.  Returns a transaction hash (ID).
 
 **Attributes**
-* `Arg` (Type) - required?
+* `location1` (String) - required
+* `location2` (String) - required
+
+
 
 
 ### /getPastStatistics
-`getPastStatistics(arg1, arg2, ...)`
+`getPastStatistics(location1, location2)`
 
-Add a description...
+Returns all information about transaction tests that have been done between two specified locations.
 
 **Attributes**
-* `Arg` (Type) - required?
+* `location1` (String) - required
+* `location2` (String) - required
+
+
 
 
 ### /subsribeToEmail
 `subscribeToEmail(Email)`
 
-Add a description...
+Adds user email address to database.  All users in email database will receive periodic emails about Nano.
 
 **Attributes**
 * `Email` (String) - required
