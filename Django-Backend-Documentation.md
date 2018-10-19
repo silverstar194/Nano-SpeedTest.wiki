@@ -48,6 +48,20 @@ List of:
 * endtime
 * initiatorip
 
+### POST /Transaction/?SenderId=&ReceiverId=
+
+Sends a single transaction from one random location to another.
+
+**Parameters**
+* SenderId
+* ReceiverId
+
+**Returns**
+* transactionid
+* senderid
+* receiverid
+* amount
+
 ### POST /Subscribe/?email={emailAddress}
 
 Adds user email address to database.  All users in email database will receive periodic emails about Nano.
