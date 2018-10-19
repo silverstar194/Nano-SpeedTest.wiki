@@ -3,24 +3,32 @@ Documentation on Django Backend
 
 ### POST /Transaction/Random
 
-Sends a single transaction from one random location to another.  
-Returns: TransactionId, SenderId, ReceiverId, Amount
+Sends a single transaction from one random location to another.
 
-**Attributes**
+**Parameters**
 * None
 
+**Returns**
+* TransactionId
+* SenderId
+* ReceiverId
+* Amount
 
-### /getSingleTransaction
-`getSingleTransaction(location1, location2)`
+### GET /Transaction/Get/?TransactionId={XXXXXXXXX}
 
-Sends a single transaction from one specified location to another.  Returns a transaction hash (ID).
+Returns the full detail of a transaction based on the transaction ID.
 
-**Attributes**
-* `location1` (String) - required
-* `location2` (String) - required
+**Parameters**
+* TransactionId
 
-
-
+**Returns**
+* TransactionId
+* SenderId
+* ReceiverId
+* Amount
+* StartTime
+* EndTime
+* InitiatorIp
 
 ### /getPastStatistics
 `getPastStatistics(location1, location2)`
