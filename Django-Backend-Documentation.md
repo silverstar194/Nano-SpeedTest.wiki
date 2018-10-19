@@ -5,6 +5,7 @@ Documentation on Django Backend
 `getSingleTransaction(arg1, arg2, ...)`
 
 Add a description...
+
 **Attributes**
 * `Arg` (Type) - required?
 
@@ -13,6 +14,7 @@ Add a description...
 `getPastStatistics(arg1, arg2, ...)`
 
 Add a description...
+
 **Attributes**
 * `Arg` (Type) - required?
 
@@ -21,5 +23,6 @@ Add a description...
 `subscribeToEmail(Email)`
 
 Add a description...
+
 **Attributes**
 * `Email` (String) - required
