@@ -15,7 +15,7 @@ https://github.com/airbnb/javascript/tree/master/react
 ## Class Definitions
 `<App/>` - has store and routes defined in it
 
-`<Homepage/>` - Go button, advanced, ads, header
+- `<Homepage/>` - Go button, advanced, ads, header
 
-- `<>`
+-- `<>`
 
