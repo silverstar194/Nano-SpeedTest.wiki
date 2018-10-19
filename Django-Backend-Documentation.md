@@ -48,10 +48,9 @@ List of:
 * endtime
 * initiatorip
 
-### /subsribeToEmail
-`subscribeToEmail(Email)`
+### POST /Subscribe/?email={emailAddress}
 
 Adds user email address to database.  All users in email database will receive periodic emails about Nano.
 
 **Attributes**
-* `Email` (String) - required
+* Email
