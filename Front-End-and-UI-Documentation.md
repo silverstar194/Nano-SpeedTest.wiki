@@ -17,5 +17,10 @@ https://github.com/airbnb/javascript/tree/master/react
 
 - `<Homepage/>` - Go button, advanced, ads, header
 
- - `<>`
+- - `<Header/>` - Tabs, Nano banner (name, about nano, etc)
 
+- `<Results/>` - Map, table of results
+
+- - `<Header/>` - Tabs, Nano banner (name, about nano, etc)
+
+- - `<Table/>` - all data about results
