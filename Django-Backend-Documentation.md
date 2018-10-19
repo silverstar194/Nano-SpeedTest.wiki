@@ -14,7 +14,7 @@ Sends a single transaction from one random location to another.
 * receiverid
 * amount
 
-### POST /Transaction/Get/?TransactionId={transactionId}
+### GET /Transaction/{transactionId}
 
 Returns the full detail of a transaction based on the transaction ID.
 
@@ -30,7 +30,7 @@ Returns the full detail of a transaction based on the transaction ID.
 * endtime
 * initiatorip
 
-### POST /Transaction/History/?SenderId={id}&ReceiverId={id}
+### GET /Transaction/History/?SenderId={id}&ReceiverId={id}
 
 Returns all information about transaction tests that have been done between two specified locations.
 
