@@ -6,41 +6,47 @@ Documentation on Django Backend
 Sends a single transaction from one random location to another.
 
 **Parameters**
-* None
+* N/A
 
 **Returns**
-* TransactionId
-* SenderId
-* ReceiverId
-* Amount
+* transactionid
+* senderid
+* receiverid
+* amount
 
-### GET /Transaction/Get/?TransactionId={transactionId}
+### POST /Transaction/Get/?TransactionId={transactionId}
 
 Returns the full detail of a transaction based on the transaction ID.
 
 **Parameters**
-* TransactionId
+* transactionid
 
 **Returns**
-* TransactionId
-* SenderId
-* ReceiverId
-* Amount
-* StartTime
-* EndTime
-* InitiatorIp
+* transactionid
+* senderid
+* receiverid
+* amount
+* starttime
+* endtime
+* initiatorip
 
-### POST /Transaction/History/?
-`getPastStatistics(location1, location2)`
+### POST /Transaction/History/?SenderId={id}&ReceiverId={id}
 
 Returns all information about transaction tests that have been done between two specified locations.
 
 **Attributes**
-* `location1` (String) - required
-* `location2` (String) - required
+* SenderID
+* ReceiverID
 
-
-
+**Returns**
+List of:
+* transactionid
+* senderid
+* receiverid
+* amount
+* starttime
+* endtime
+* initiatorip
 
 ### /subsribeToEmail
 `subscribeToEmail(Email)`
