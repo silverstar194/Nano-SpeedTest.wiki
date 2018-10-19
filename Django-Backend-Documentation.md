@@ -30,7 +30,7 @@ Returns the full detail of a transaction based on the transaction ID.
 * endtime
 * initiatorip
 
-### GET /Transactions?SenderId={id}&ReceiverId={id}
+### GET /Transactions?Sender={Madison}&Receiver={London}
 
 Returns all information about transaction tests that have been done between two specified locations.
 
@@ -48,7 +48,7 @@ List of:
 * endtime
 * initiatorip
 
-### POST /Transactions?SenderId={id}&ReceiverId={id}
+### POST /Transactions?Sender={Madison}&Receiver={London}
 
 Sends a single transaction from one random location to another.
 
