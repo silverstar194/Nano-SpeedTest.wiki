@@ -13,3 +13,4 @@ https://www.fullstackreact.com/articles/deploying-a-react-app-to-s3/
 https://github.com/airbnb/javascript/tree/master/react
 
 ## Class Definitions
+<App/> - has store in it
