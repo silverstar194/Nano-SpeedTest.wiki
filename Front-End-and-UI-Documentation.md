@@ -17,5 +17,5 @@ https://github.com/airbnb/javascript/tree/master/react
 
 - `<Homepage/>` - Go button, advanced, ads, header
 
--- `<>`
+- - `<>`
 
