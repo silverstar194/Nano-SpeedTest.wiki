@@ -1,10 +1,10 @@
 Documentation on Django Backend
 # API Calls
 
-### /getRandomTransaction
-`getSingleTransaction()`
+### POST /Transaction/Random
 
-Sends a single transaction from one random location to another.  Returns a transaction hash (ID).
+Sends a single transaction from one random location to another.  
+Returns: TransactionId, SenderId, ReceiverId, Amount
 
 **Attributes**
 * None
