@@ -12,7 +12,7 @@ https://www.fullstackreact.com/articles/deploying-a-react-app-to-s3/
 ### React Style Guide
 https://github.com/airbnb/javascript/tree/master/react
 
-## Class Definitions
+## Component Definitions
 `<App/>` - has store and routes defined in it
 
 - `<Homepage/>` - Go button, advanced, ads, header
@@ -24,3 +24,23 @@ https://github.com/airbnb/javascript/tree/master/react
 - - `<Header/>` - Tabs, Nano banner (name, about nano, etc)
 
 - - `<Table/>` - all data about results
+
+## State
+- `Active Page`
+- `Request / Response state`
+- `All result table data (array of objects)`
+- - `Hash`
+- - `Timing`
+- - `Origin and Destination`
+- - `Amount sent`
+
+## Reducers
+
+## Actions
+
+## Selectors
+
+## Styles
+
+## Tests
+
