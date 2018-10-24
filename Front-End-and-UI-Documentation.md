@@ -13,9 +13,9 @@ https://www.fullstackreact.com/articles/deploying-a-react-app-to-s3/
 https://github.com/airbnb/javascript/tree/master/react
 
 ## Component Definitions
-`<App/>` - has store and routes defined in it
+`<Index/>` - has store and routes defined in it
 
-- `<Homepage/>` - Go button, advanced, ads, header
+- `<HomePage/>` - Go button, advanced, ads, header
 
 - - `<Header/>` - Tabs, Nano banner (name, about nano, etc)
 
@@ -24,6 +24,8 @@ https://github.com/airbnb/javascript/tree/master/react
 - - `<Header/>` - Tabs, Nano banner (name, about nano, etc)
 
 - - `<Table/>` - all data about results
+
+- `<NotFoundPage/>` - Map, table of results
 
 ## State
 - `Active Page`
