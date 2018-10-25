@@ -46,3 +46,6 @@ https://github.com/airbnb/javascript/tree/master/react
 
 ## Tests
 
+## Visuals
+- Spinner: https://codepen.io/anon/pen/YJRvjJ
+
