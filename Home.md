@@ -9,6 +9,10 @@ https://docs.google.com/document/d/15GRSiPibBYkPTNdjm_r_80l5MZXtPCF9u4pLElLiURg/
 Other Team's Design Review
 https://docs.google.com/document/d/1OkEWnYO7MKSWGMEPzzHG6_O9UPbHyQaf6CQbv9B300c/edit?usp=sharing (To be done Sunday w/ Information from Doc on sidebar)
 
+Progress Report
+https://docs.google.com/document/d/1NYpzvKQZDpoadFmCSKmhNrFZPXjHFH5nppZXImZHkUU/edit?usp=sharing
+
+
 ### Our useful links:
 1. Discord: https://discord.gg/TkgQ6aR
 2. Google Calendar for Deadlines and Meetings:
