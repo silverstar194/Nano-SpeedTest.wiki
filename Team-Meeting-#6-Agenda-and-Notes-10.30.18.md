@@ -4,6 +4,8 @@ Stand up
 * What have you been doing?
 * What do you need to do to complete iteration #1?
 
+_Individual code in by end-of-day tomorrow sooner if possible._
+
 Documentation:
 * How is that coming?
   * Update Requirement Document
