@@ -35,6 +35,8 @@ Most of this we won't need to know fully. Focus on Node Setup, Key Management an
 4. Subreddit: https://www.reddit.com/r/nanocurrency/
 5. Free Nano for trials:  https://nanofaucet.org/
 
+## Deep Details of Protocol
+1. https://github.com/georgehara/nano/wiki/unofficial
 
 ### Other tools likely leveraged
 1. AWS Lambda: https://docs.aws.amazon.com/lambda/latest/dg/lambda-introduction-function.html
