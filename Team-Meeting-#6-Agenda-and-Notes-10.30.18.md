@@ -1,0 +1,16 @@
+# Meeting Outline
+
+Stand up
+* What have you been doing?
+* What do you need to do to complete iteration #1?
+
+Documentation:
+* How is that coming?
+
+General Team issues and discussion
+
+Break off for interrole issues and discussion
+
+Notes:
+
+https://docs.google.com/document/d/1wlAVddtIpMRmcc_77ueSPDbwWnuWlGpI0RFBp4p4-2Y/edit?usp=sharing
