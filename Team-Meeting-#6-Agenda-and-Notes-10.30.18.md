@@ -7,6 +7,8 @@ Stand up
 Documentation:
 * How is that coming?
 
+Github branches and pull requests
+
 General Team issues and discussion
 
 Break off for interrole issues and discussion
