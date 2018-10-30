@@ -6,6 +6,10 @@ Stand up
 
 Documentation:
 * How is that coming?
+  * Update Requirement Document
+  * Update Implementation Document
+  * Progress Update
+  * README file
 
 Github branches and pull requests
 
