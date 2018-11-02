@@ -29,6 +29,7 @@ Total Running cost
 * Filter node connections via IP
 * Move backend to server and disable debug mode
 * Add domain name
+* reCAPTCHA for rate limiting and some protection on REST endpoints
 
 
 ## Roles and Redistribution
