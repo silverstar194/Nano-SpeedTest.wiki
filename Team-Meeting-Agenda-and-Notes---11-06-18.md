@@ -12,6 +12,7 @@ Total Running cost
 * $15 AWS database
 * $15 AWS backend
 * Nodes $15 ($5*3)
+
 ($15+$15)*.1 = $18 per month hard cash
 
 
