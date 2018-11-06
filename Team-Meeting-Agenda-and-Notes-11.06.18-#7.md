@@ -30,6 +30,7 @@ Total Running cost
 * Move backend to server and disable debug mode
 * Add domain name
 * reCAPTCHA for rate limiting and some protection on REST endpoints
+* Link in source node to Github
 
 
 ## Roles and Redistribution
