@@ -1,17 +1,20 @@
 # Meeting Outline
 
 ### Stand up
-What have you been doing?
-What do you need to do to complete iteration #2?
+* What have you been doing?
+* What do you need to do to complete iteration #2?
 
-Individual code in by end-of-day tomorrow.
+* Individual code in by end-of-day tomorrow.
 
 ### Documentation:
 
 **How is that coming?**
 * Progress Update
 
+
+
 General Team issues and discussion
+
 Break off for interrole issues and discussion
 
 Notes:
