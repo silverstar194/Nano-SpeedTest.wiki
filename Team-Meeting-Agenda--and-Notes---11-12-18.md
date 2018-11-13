@@ -4,13 +4,15 @@
 * What have you been doing?
 * What do you need to do to complete iteration #2?
 
-* Individual code in by end-of-day tomorrow.
+Individual code in by end-of-day tomorrow.
 
 ### Documentation:
 
 **How is that coming?**
 * Progress Update
 
+
+Swapping in Digital Ocean nodes and general node addition/startup service.
 
 
 General Team issues and discussion
