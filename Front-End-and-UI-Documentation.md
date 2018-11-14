@@ -49,3 +49,33 @@ https://github.com/airbnb/javascript/tree/master/react
 ## Visuals
 - Spinner: https://codepen.io/anon/pen/YJRvjJ
 
+## Endpoints
+
+Two endpoints - generate and request
+
+`transactions/send`
+All request to this endpoint are a JSON with one key.
+{
+        transactions: [
+		{
+			originNodeId: 1,
+			destinationNodeId: 2
+		},
+                {
+			originNodeId: 56,
+			destinationNodeId: 82
+		}
+	]
+}
+
+1. No params {originNodeId: null, distinationnodeid: null} = random
+2. {originNodeId: 123, destinationNodeId: 234} two selected
+3. [{}., {}, …. {}] number specified by user
+
+We are given back a single ID and an array of all the transactions that will happen
+{id, [{to, from, amount}...{}]}
+
+Both are still posts
+
+
+
