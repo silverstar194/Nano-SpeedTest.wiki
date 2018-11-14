@@ -11,6 +11,7 @@ Individual code in by end-of-day tomorrow.
 **How is that coming?**
    
    -Progress Update
+   -Headers for Troy
 
 
 * Swapping in Digital Ocean nodes and general node addition/startup service.
