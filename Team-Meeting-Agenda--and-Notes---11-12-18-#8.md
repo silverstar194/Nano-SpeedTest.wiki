@@ -46,3 +46,6 @@ Individual code in by end-of-day tomorrow.
 Notes:
 https://docs.google.com/document/d/1sdZQioeiS-1oui6AAu6ucbxj_kaKjtL5EKSBdD0jiC8/edit?usp=sharing
 
+Last week:
+https://docs.google.com/document/d/1p7gc39MOJTD3BChfZoQp9QlpY1CzclbydV3SDeX9vOM/edit
+
