@@ -35,8 +35,6 @@ Individual code in by end-of-day tomorrow.
 
 - [X] Add domain name
 
-- [ ] reCAPTCHA for rate limiting and some protection on REST endpoints
-
 - [ ] Link in source node to Github
 
 * General Team issues and discussion
