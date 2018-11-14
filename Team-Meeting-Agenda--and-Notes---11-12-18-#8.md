@@ -21,6 +21,29 @@ Individual code in by end-of-day tomorrow.
 
 * Break off for interrole issues and discussion
 
+
+## Last week meeting items:
+- [ ] Multiple location selection
+- [ ] Multiple Transactions
+- [ ] Advanced info. and past stats.
+- [ ] Ad space (like nanode.co)? To offset hosting fees
+- [ ] Address fall over issues from iteration #1
+
+- [ ] Handle exceptions more robustly
+
+- [X] Secure connection between nodes and backend (SSL or HTTPS)
+
+- [ ] Filter node connections via IP
+
+- [ ] Move backend to server and disable debug mode
+
+- [X] Add domain name
+
+- [ ] reCAPTCHA for rate limiting and some protection on REST endpoints
+
+- [ ] Link in source node to Github
+
+
 Notes:
 https://docs.google.com/document/d/1sdZQioeiS-1oui6AAu6ucbxj_kaKjtL5EKSBdD0jiC8/edit?usp=sharing
 
