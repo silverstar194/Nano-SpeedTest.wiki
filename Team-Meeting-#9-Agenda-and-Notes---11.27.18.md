@@ -17,6 +17,7 @@ Sean M.:
 * How do ads work section
 * How much are you sending
 * Add more nodes
+* Beta server
 
 Sean and Ben:
 
