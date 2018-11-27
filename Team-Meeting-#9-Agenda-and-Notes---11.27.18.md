@@ -34,3 +34,6 @@ Demo time Thursday 6:30, possible to move it earlier?
 General Team issues and discussion
 
 Break off for interrole issues and discussion
+
+Notes:
+https://docs.google.com/document/d/1ZP8-D9SRQ9dAmEU8B7Lajz7ANPUTvmwr6LsGnp_GDEM/edit?usp=sharing
