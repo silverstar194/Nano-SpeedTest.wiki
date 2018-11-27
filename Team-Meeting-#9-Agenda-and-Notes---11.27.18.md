@@ -27,6 +27,8 @@ Jacob, Sophia, and Erik:
 
 * I'll have a beta server up asap for testing
 
+Demo time Thursday 6:30, possible to move it earlier?
+
 **Any criterial bugs or things we need to address?**
  
 General Team issues and discussion
