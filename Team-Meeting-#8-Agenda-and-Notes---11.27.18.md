@@ -18,7 +18,7 @@ Sean and Ben:
 * Ad page integration with backend
 * Google analytics [DONE?]
 
-Jacob Sophia, and Erik:
+Jacob, Sophia, and Erik:
 * I'll have a beta server up asap for testing
 
 General Team issues and discussion
