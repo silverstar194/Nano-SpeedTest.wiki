@@ -21,7 +21,7 @@ Sean and Ben:
 Jacob, Sophia, and Erik:
 * I'll have a beta server up asap for testing
 
-Any criterial bugs or things we need to address?
+**Any criterial bugs or things we need to address?**
  
 General Team issues and discussion
 
