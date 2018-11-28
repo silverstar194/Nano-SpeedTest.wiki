@@ -27,6 +27,7 @@ Sean and Ben:
 Jacob, Sophia, and Erik:
 
 * I'll have a beta server up asap for testing
+* http://68.183.137.105/nodes/list
 
 Demo time Thursday 6:30, possible to move it earlier?
 
