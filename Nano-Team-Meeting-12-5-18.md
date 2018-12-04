@@ -1,4 +1,6 @@
 Final TODOs from last week
+Everyone:
+* Github issues for other team
 
 Mitch:
 * Switch times [DONE]
@@ -14,15 +16,17 @@ Sean M.:
 * How much are you sending [DONE]
 * Add more nodes [DONE]
 * Beta server [DONE]
+* Github issues
 
 Sean and Ben:
 * Ad page integration with backend [DONE]
 * Google analytics [DONE]
 * Rerun button
 * Drop downs under 'GO' button
+* Github issues
 
 Jacob, Sophia, and Erik:
-
+* Github issues for other team
 I'll have a beta server up:
 https://beta.nanospeed.live/
 
