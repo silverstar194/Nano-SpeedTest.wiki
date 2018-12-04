@@ -1,6 +1,8 @@
-Final TODOs from last week
-Everyone:
+
+## TODOs Everyone:
 * Github issues for other team
+
+## Final TODOs from last week
 
 Mitch:
 * Switch times [DONE]
@@ -30,11 +32,14 @@ Jacob, Sophia, and Erik:
 I'll have a beta server up:
 https://beta.nanospeed.live/
 
-Any criterial bugs or things we need to address?
+**Any criterial bugs or things we need to address?**
+
 -Troy needs to address node stability issues
+
 https://github.com/nanocurrency/raiblocks/issues/1418
 
-General Team issues and discussion
+**General Team issues and discussion**
+
 -Peer reviews
 
 Break off for interrole issues and discussion
