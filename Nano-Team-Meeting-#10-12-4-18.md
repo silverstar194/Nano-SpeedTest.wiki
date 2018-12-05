@@ -2,6 +2,14 @@
 ## TODOs Everyone:
 * Github issues for other team
 
+The link for our code is in the set-up walkthrough:
+https://docs.google.com/document/d/17SzZhCkDQjp_XXSDh7YZF-X5bm7HPrj9fVqn54B7CbA/edit?usp=sharing
+
+Also, here is our epic bug tracker:
+https://docs.google.com/spreadsheets/d/1nplFztNdFJLCitMu3kYhLtYEEnksfKMCxQCaZJOY9Gc/edit?usp=sharing
+
+
+
 ## Final TODOs from last week
 
 Mitch:
