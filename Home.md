@@ -17,6 +17,8 @@ Progress Report Iteration #2
 
 https://docs.google.com/document/d/1w5nXvFKORd6iNJX18v5t9-rwSz15e7mTZwsFBKLP5W4/edit?usp=sharing
 
+Demo Slides:
+https://docs.google.com/presentation/d/1HXRrBUq_tSsZxqWNaLBGM3SEcKKVzM06SpD6JAnwO_w/edit?usp=sharing
 
 ### Our useful links:
 1. Discord: https://discord.gg/TkgQ6aR
