@@ -53,3 +53,6 @@ https://github.com/nanocurrency/raiblocks/issues/1418
 Break off for interrole issues and discussion
 
 Notes continued from last week: https://docs.google.com/document/d/1ZP8-D9SRQ9dAmEU8B7Lajz7ANPUTvmwr6LsGnp_GDEM/edit?usp=sharing
+
+Google Slides:
+https://docs.google.com/presentation/d/1HXRrBUq_tSsZxqWNaLBGM3SEcKKVzM06SpD6JAnwO_w/edit?usp=sharing
