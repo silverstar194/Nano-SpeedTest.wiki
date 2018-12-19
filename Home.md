@@ -7,8 +7,7 @@ Design and Planning Document Live Doc:
 https://docs.google.com/document/d/15GRSiPibBYkPTNdjm_r_80l5MZXtPCF9u4pLElLiURg/edit?usp=sharing
 
 Other Team's Design Review
-https://docs.google.com/document/d/1OkEWnYO7MKSWGMEPzzHG6_O9UPbHyQaf6CQbv9B300c/edit?usp=sharing (To be done Sunday w/ Information from Doc on sidebar)
-
+https://docs.google.com/document/d/1OkEWnYO7MKSWGMEPzzHG6_O9UPbHyQaf6CQbv9B300c/edit?usp=sharing
 Progress Report Iteration #1
 
 https://docs.google.com/document/d/1NYpzvKQZDpoadFmCSKmhNrFZPXjHFH5nppZXImZHkUU/edit?usp=sharing
@@ -33,7 +32,6 @@ https://calendar.google.com/calendar?cid=amk2dWZwbTgzaDlwMjFrcTl1b3R1bGN2MzBAZ3J
 4. All in one install tool for Nano node: https://github.com/lephleg/nano-node-docker
 
 Most of this we won't need to know fully. Focus on Node Setup, Key Management and Block generation. 
-
 
 ### General information on Nano
 1. Official Website: https://nano.org/
